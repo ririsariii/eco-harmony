@@ -1,6 +1,11 @@
-# UAS Pemweb EcoHarmony
+# UAS Pemweb Eco Harmony
 
 EcoHarmony adalah proyek akhir untuk mata kuliah Pengembangan Web. Proyek ini bertujuan untuk menciptakan platform yang mendukung kesadaran lingkungan dengan berbagai fitur seperti berita, tips, dan manajemen bank sampah.
+
+## Nama Kelompok 
+1. Krisna Eko Prasetyo
+2. Azzahra Rahmadani
+3. Yuliani Purwitasari
 
 ## Daftar Isi
 - [Fitur](#fitur)
